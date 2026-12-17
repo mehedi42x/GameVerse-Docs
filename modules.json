@@ -1,0 +1,70 @@
+{
+    "docs": "GameVerse Docs",
+    "docsVersion": "0.1.0",
+    "modules": [
+        {
+            "dependsOn": [],
+            "name": "developer-guide",
+            "path": "docs/developer/",
+            "version": "0.1.0"
+        },
+        {
+            "dependsOn": [],
+            "name": "engine-guide",
+            "path": "docs/engine/",
+            "version": "0.1.0"
+        },
+        {
+            "dependsOn": [],
+            "name": "platform-guide",
+            "path": "docs/platform/",
+            "version": "0.1.0"
+        },
+        {
+            "dependsOn": [],
+            "name": "ecosystem",
+            "path": "docs/ecosystem/",
+            "version": "0.1.0"
+        },
+        {
+            "dependsOn": [],
+            "name": "branding",
+            "path": "branding/",
+            "version": "0.1.0"
+        },
+        {
+            "dependsOn": [
+                "platform-guide"
+            ],
+            "name": "signing",
+            "path": "docs/signing/",
+            "version": "0.1.0"
+        },
+        {
+            "dependsOn": [],
+            "name": "versioning",
+            "path": "docs/VERSIONING.md",
+            "version": "0.1.0"
+        },
+        {
+            "dependsOn": [
+                "branding",
+                "developer-guide"
+            ],
+            "name": "site",
+            "path": "site/",
+            "version": "0.1.0"
+        },
+        {
+            "dependsOn": [
+                "versioning"
+            ],
+            "name": "checks",
+            "path": "tools/",
+            "version": "0.1.0"
+        }
+    ],
+    "releaseTagConvention": "v<version>",
+    "tagConvention": "<module>/v<version>",
+    "versioning": "semver-per-module"
+}
