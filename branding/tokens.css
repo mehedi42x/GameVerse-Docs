@@ -1,0 +1,16 @@
+/* GameVerse design tokens — source: branding/design-tokens.json */
+:root {
+  --gv-bg: #0B0D17;
+  --gv-bg2: #101426;
+  --gv-card: #171C2E;
+  --gv-elevated: #20263A;
+  --gv-primary: #8B5CF6;
+  --gv-bright: #A78BFA;
+  --gv-cyan: #22D3EE;
+  --gv-text: #F8FAFC;
+  --gv-muted: #A1A8BA;
+  --gv-success: #34D399;
+  --gv-warning: #FBBF24;
+  --gv-error: #F87171;
+  --gv-border: #262E4A;
+}

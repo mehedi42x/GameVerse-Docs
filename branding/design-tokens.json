@@ -1,0 +1,26 @@
+{
+  "color": {
+    "bg": "#0B0D17",
+    "bg2": "#101426",
+    "card": "#171C2E",
+    "elevated": "#20263A",
+    "primary": "#8B5CF6",
+    "bright": "#A78BFA",
+    "cyan": "#22D3EE",
+    "text": "#F8FAFC",
+    "muted": "#A1A8BA",
+    "success": "#34D399",
+    "warning": "#FBBF24",
+    "error": "#F87171",
+    "border": "#262E4A"
+  },
+  "font": {
+    "sans": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+    "studio": "Inter, system-ui, sans-serif"
+  },
+  "radius": {
+    "card": "20px",
+    "pill": "999px"
+  },
+  "$source": "Gameverse/apps/website/src/styles.css :root (2026-12-17)"
+}
