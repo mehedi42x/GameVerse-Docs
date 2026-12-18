@@ -2,9 +2,18 @@
 
 Developer + platform documentation and branding for the GameVerse
 ecosystem, extracted 2026-12-17 from `Gameverse`, `GameVerse-SDK`, and
-`GameVerse-Engine` (provenance: `PROVENANCE.md`). Local repo contents
-only — not published/uploaded yet; docs-site launch is the split trigger
-(roadmap §3).
+`GameVerse-Engine` (provenance: `PROVENANCE.md`). Cutover is done:
+this split repo is the docs source (see banner above). No docs-site
+hosting/domain yet — that stays an owner decision.
+
+
+> **Source of truth (cutover done):** the split `GameVerse-*` repos are
+> the source for their areas; deploy sources were repointed to them
+> (verified 2026-12-17). The main `Gameverse` repo holds only
+> docs/games/packages/scripts (pre-split tree at tag `monorepo-final`)
+> and is not the live runtime or shipping source. Local edits in this
+> checkout are not uploaded or deployed until the owner approves a
+> publish; production deployment always needs that explicit approval.
 
 ## Modules (each versioned separately, SemVer + `<module>/v<version>`)
 
@@ -32,6 +41,5 @@ python3 -m unittest discover -s tests
 
 Some platform pages are early-phase snapshots (e.g. Phase-1
 `ARCHITECTURE`/`API_REFERENCE`/`KNOWN_LIMITATIONS`) kept for provenance —
-the ecosystem audit is the current-state source. No license file yet:
-distribution terms are the owner's decision. No domain/docs-site
-hosting yet.
+the ecosystem audit is the current-state source. Proprietary: see `LICENSE` (all rights reserved; changing the terms
+is the owner's decision). No domain/docs-site hosting yet.

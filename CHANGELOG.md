@@ -3,6 +3,9 @@
 Per-module entries; tag `<module>/v<version>` (see docs/VERSIONING.md).
 
 ## Unreleased
+- check_modules/check_links synced byte-identical from canonical
+  GameVerse-Tools copies; added proprietary LICENSE and tests/README;
+  README cutover status corrected (split repos are source).
 
 ## v0.1.0 — 2026-12-17 (initial extraction)
 - developer-guide/v0.1.0 — SDK getting started/API/compatibility/package
